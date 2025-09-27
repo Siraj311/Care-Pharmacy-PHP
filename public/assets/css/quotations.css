@@ -1,0 +1,118 @@
+.presDisplay {
+    display: flex;
+    padding: 15px 100px;
+}
+
+.presdisplay-left {
+    display: flex;
+    gap: 17px;
+    padding: 0 20px;
+    width: 50%;
+}
+
+.presdisplay-img-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.presdisplay-img-list img {
+    height: 110px;
+}
+
+.presdisplay-main-img {
+    height: 600px;
+}
+
+.presdisplay-right {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    padding: 0 20px;
+}
+
+.presDisplay table {
+  min-height: 40%;
+  border: 1px solid black;
+}
+
+.presdisplay-right .form-fields {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.logInSignUp {
+    justify-content: flex-end;
+    width: 100%;
+}
+
+.logInSignUp-fields {
+    display: flex;
+    gap: 5px;
+    margin-top: 20px;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.logInSignUp-fields input {
+    height: 50px;
+    width: 50%;
+    padding-left: 20px;
+    border: 1px solid #c9c9c9;
+    outline: none;
+    color: #5c5c5c;
+    font-size: 12px;
+}
+
+
+.logInSignUp-fields button {
+    width: 157px;
+    height: 58px;
+    outline: none;
+    margin-top: 10px;
+    border: 1px solid #7a7a7a;
+    border-radius: 75px;
+    color: #515151;
+    font-size: 20px;
+    font-weight: 500;
+    background: white;
+    cursor: pointer;
+}
+
+.logInSignUp-fields button:hover {
+
+    border: 1px solid #7a7a7a;
+    color: white;
+    background: #515151;
+    transform: scale(1.05);
+    transition: 0.5s;
+}
+
+.send_quotation_btn_container {
+  display: flex;
+  width: 100%;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+
+.send_quotation_btn {
+  width: 60%;
+  height: 60px;
+  margin: 20px 0 0 0;
+  color: white;
+  background: gray;
+  border: none;
+  font-size: 24px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.thumb {
+    cursor: pointer;
+}
+
+.thumb.active {
+  border: 4px solid #515151;
+  opacity: 0.8;
+}
